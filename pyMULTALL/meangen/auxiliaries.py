@@ -679,6 +679,8 @@ def print_input_file(input_data, legacy=True, input_file='meangen.in'):
 
 def _format_legacy_input(input_data):
     
+    raise NotImplementedError('Still unfinished!')
+    
     # formatted keeping the original syntax, which usually had "comments"
     # starting either on column 25 (with an initial space, so effectively
     # starting on column 26) or on column 6
